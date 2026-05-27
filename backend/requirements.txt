@@ -1,0 +1,9 @@
+transformers
+diffusers==0.32.2
+huggingface-hub==0.30.2
+torch
+pydantic
+boto3
+python-dotenv
+modal
+requests
